@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+*.pem
+*.key
+*.db
+*.db-journal
+.vscode/
+.idea/

@@ -1,0 +1,29 @@
+{
+  "name": "bidistudio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "100% offline browser studio for Urdu, Arabic, and Persian RTL subtitle repair, Unicode normalization, reversed PDF text recovery, and Roman-Urdu transliteration.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "validate-plugins": "node scripts/validate-plugins.mjs"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.4"
+  }
+}
