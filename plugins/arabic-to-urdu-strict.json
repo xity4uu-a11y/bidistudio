@@ -1,0 +1,36 @@
+{
+  "id": "arabic-to-urdu-strict",
+  "name": "Arabic to Urdu Strict Typography",
+  "nameUr": "عربی سے خالص اردو یونی کوڈ",
+  "version": "1.0.0",
+  "targetTool": "unicode",
+  "targetApp": "Nastaliq Publishing / Search Indexing / ASS Subtitles",
+  "description": "Strict Urdu orthographic normalization: converts Arabic Kaf, Yeh, Alef Maksura, Arabic Heh, and Teh Marbuta to Urdu codepoints, standardizes Urdu punctuation and Eastern-Arabic digits, while preserving ZWNJ and aspirated Do-chashmi He.",
+  "descriptionUr": "نستعلیق طباعت اور سرچ انڈیکسنگ کے لیے کاف، ی، ہ، تاء مربوطہ، رموز اوقاف اور اردو ہندسوں کی مکمل درستگی۔",
+  "exportFormat": "ass",
+  "unicode": {
+    "fixArabicKaf": true,
+    "fixArabicYeh": true,
+    "fixAlefMaksura": true,
+    "fixPresentationForms": true,
+    "hehMode": "urdu-heh-goal",
+    "tehMarbutaMode": "heh-goal",
+    "preserveDoChashmiHe": true,
+    "stripZeroWidthJunk": true,
+    "preserveZwnj": true,
+    "normalizeUrduPunctuation": true,
+    "digits": "to-urdu"
+  },
+  "bidi": {
+    "mode": "isolates",
+    "isolateEmbeddedLtr": true,
+    "anchorTrailingPunctuation": true
+  },
+  "subtitleDefaults": {
+    "maxCharsPerLine": 42,
+    "maxLines": 2,
+    "maxCps": 20,
+    "wrapLines": false,
+    "assFontName": "Jameel Noori Nastaleeq"
+  }
+}

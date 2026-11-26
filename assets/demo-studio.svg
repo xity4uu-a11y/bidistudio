@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="BidiStudio workspace interface preview">
+  <rect width="1200" height="680" rx="14" fill="#FAFAFA" />
+  <rect x="0.5" y="0.5" width="1199" height="679" rx="13.5" fill="none" stroke="#E4E4E7" />
+
+  <!-- Top Header Card -->
+  <rect x="28" y="24" width="1144" height="100" rx="10" fill="#FFFFFF" stroke="#E4E4E7" />
+  <rect x="48" y="42" width="34" height="34" rx="8" fill="#F4F4F5" stroke="#D4D4D8" />
+  <text x="65" y="63" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10" font-weight="700" fill="#09090B">LR/RL</text>
+  <text x="94" y="57" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#09090B">BidiStudio</text>
+  <rect x="184" y="42" width="166" height="22" rx="11" fill="#F0FDF4" stroke="#BBF7D0" />
+  <text x="267" y="57" text-anchor="middle" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="600" fill="#15803D">100% Local · 0 Bytes Uploaded</text>
+  <text x="94" y="75" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#71717A">Urdu, Arabic &amp; Persian RTL Subtitle, Bidi &amp; Typography Repair Studio</text>
+
+  <!-- Header Right Controls -->
+  <rect x="780" y="44" width="210" height="30" rx="6" fill="#FFFFFF" stroke="#D4D4D8" />
+  <text x="794" y="63" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#27272A">Preset: Premiere Pro Urdu SRT</text>
+  <rect x="1000" y="44" width="70" height="30" rx="6" fill="#F4F4F5" stroke="#E4E4E7" />
+  <text x="1035" y="63" text-anchor="middle" font-family="'Noto Naskh Arabic', 'Segoe UI', sans-serif" font-size="12" fill="#09090B">EN / UR</text>
+  <rect x="1080" y="44" width="72" height="30" rx="6" fill="#F4F4F5" stroke="#E4E4E7" />
+  <text x="1116" y="63" text-anchor="middle" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#09090B">Dark</text>
+
+  <!-- Tabs Bar -->
+  <line x1="28" y1="88" x2="1172" y2="88" stroke="#E4E4E7" />
+  <text x="52" y="110" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="600" fill="#09090B">RTL Subtitles</text>
+  <line x1="48" y1="123" x2="140" y2="123" stroke="#18181B" stroke-width="2" />
+  <text x="176" y="110" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#71717A">Broken PDF Text</text>
+  <text x="310" y="110" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#71717A">Roman Urdu</text>
+  <text x="418" y="110" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#71717A">Unicode Inspector</text>
+
+  <!-- KPI Strip -->
+  <g>
+    <rect x="28" y="142" width="274" height="62" rx="8" fill="#FFFFFF" stroke="#E4E4E7" />
+    <text x="44" y="164" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#71717A">Cues Parsed</text>
+    <text x="44" y="191" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="20" font-weight="700" fill="#09090B">5</text>
+
+    <rect x="318" y="142" width="274" height="62" rx="8" fill="#FFFFFF" stroke="#E4E4E7" />
+    <text x="334" y="164" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#71717A">Codepoints Fixed</text>
+    <text x="334" y="191" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="20" font-weight="700" fill="#15803D">29</text>
+
+    <rect x="608" y="142" width="274" height="62" rx="8" fill="#FFFFFF" stroke="#E4E4E7" />
+    <text x="624" y="164" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#71717A">LTR Runs Isolated</text>
+    <text x="624" y="191" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="20" font-weight="700" fill="#09090B">9</text>
+
+    <rect x="898" y="142" width="274" height="62" rx="8" fill="#FFFFFF" stroke="#E4E4E7" />
+    <text x="914" y="164" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="11.5" fill="#71717A">CPS / Layout Warnings</text>
+    <text x="914" y="191" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="20" font-weight="700" fill="#A16207">1</text>
+  </g>
+
+  <!-- Left Column: Source & Controls -->
+  <rect x="28" y="220" width="520" height="200" rx="10" fill="#FFFFFF" stroke="#E4E4E7" />
+  <text x="46" y="246" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#09090B">Source Subtitle Track</text>
+  <rect x="470" y="230" width="60" height="22" rx="5" fill="#F4F4F5" stroke="#E4E4E7" />
+  <text x="500" y="245" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#52525B">.srt</text>
+
+  <rect x="46" y="260" width="484" height="142" rx="8" fill="#F4F4F5" stroke="#E4E4E7" />
+  <g font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#3F3F46">
+    <text x="60" y="284">1</text>
+    <text x="60" y="302">00:00:01,000 --&gt; 00:00:04,600</text>
+    <text x="60" y="324" fill="#18181B">[Urdu + Premiere Pro 2026 + trailing !]</text>
+    <text x="60" y="352">2</text>
+    <text x="60" y="370">00:00:04,900 --&gt; 00:00:08,800</text>
+    <text x="60" y="390" fill="#18181B">[Arabic Kaf U+0643 + CapCut / VLC + ?]</text>
+  </g>
+
+  <!-- Bidi & Unicode Controls Card -->
+  <rect x="28" y="436" width="520" height="216" rx="10" fill="#FFFFFF" stroke="#E4E4E7" />
+  <text x="46" y="462" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#09090B">Bidi &amp; Unicode Controls</text>
+  <rect x="46" y="476" width="484" height="32" rx="6" fill="#FAFAFA" stroke="#D4D4D8" />
+  <text x="58" y="496" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#09090B">Mode: Premiere / CapCut / VLC Legacy (RLE + RLM Anchors)</text>
+
+  <g font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="12" fill="#27272A">
+    <rect x="46" y="522" width="14" height="14" rx="3" fill="#18181B" />
+    <path d="M49.5 529l2.5 2.5 4.5-5" fill="none" stroke="#FFFFFF" stroke-width="1.6" />
+    <text x="70" y="533">Fix Arabic Kaf (U+0643 -&gt; U+06A9) &amp; Yeh (U+064A -&gt; U+06CC)</text>
+
+    <rect x="46" y="550" width="14" height="14" rx="3" fill="#18181B" />
+    <path d="M49.5 557l2.5 2.5 4.5-5" fill="none" stroke="#FFFFFF" stroke-width="1.6" />
+    <text x="70" y="561">Preserve legitimate ZWNJ (U+200C) · Strip stray ZWSP / BOM</text>
+
+    <rect x="46" y="578" width="14" height="14" rx="3" fill="#18181B" />
+    <path d="M49.5 585l2.5 2.5 4.5-5" fill="none" stroke="#FFFFFF" stroke-width="1.6" />
+    <text x="70" y="589">Isolate embedded English, URLs, currency ($49) &amp; timestamps (12:30)</text>
+
+    <rect x="46" y="606" width="14" height="14" rx="3" fill="#18181B" />
+    <path d="M49.5 613l2.5 2.5 4.5-5" fill="none" stroke="#FFFFFF" stroke-width="1.6" />
+    <text x="70" y="617">Anchor trailing punctuation at visual line end</text>
+  </g>
+
+  <!-- Right Column: 16:9 Live Preview -->
+  <rect x="564" y="220" width="608" height="278" rx="10" fill="#FFFFFF" stroke="#E4E4E7" />
+  <text x="582" y="246" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#09090B">Live 16:9 RTL Video Frame Preview</text>
+  <rect x="1028" y="228" width="126" height="26" rx="6" fill="#F4F4F5" stroke="#E4E4E7" />
+  <rect x="1031" y="231" width="60" height="20" rx="4" fill="#FFFFFF" />
+  <text x="1061" y="245" text-anchor="middle" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="600" fill="#09090B">Nastaliq</text>
+  <text x="1122" y="245" text-anchor="middle" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="11" fill="#71717A">Naskh</text>
+
+  <!-- Dark 16:9 Cinema Canvas -->
+  <rect x="582" y="262" width="572" height="190" rx="8" fill="#111113" stroke="#27272A" />
+  <text x="598" y="282" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#A1A1AA">1920 x 1080</text>
+  <text x="1138" y="282" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="10.5" fill="#A1A1AA">00:00:01,000 -&gt; 00:00:04,600</text>
+
+  <rect x="640" y="388" width="456" height="44" rx="6" fill="#09090B" fill-opacity="0.88" stroke="#3F3F46" />
+  <text x="868" y="415" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12.5" fill="#FAFAFA">[RLI]  Urdu RTL Cue  [LRI] Premiere Pro 2026 [PDI]  ! [RLM][PDI]</text>
+
+  <text x="582" y="479" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#71717A">Cue 1 / 5</text>
+  <rect x="1008" y="463" width="66" height="22" rx="11" fill="#F0FDF4" stroke="#BBF7D0" />
+  <text x="1041" y="478" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="600" fill="#15803D">16.1 CPS</text>
+  <rect x="1082" y="463" width="72" height="22" rx="5" fill="#F4F4F5" stroke="#E4E4E7" />
+  <text x="1118" y="478" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#52525B">3.6s</text>
+
+  <!-- Export & Audit Card -->
+  <rect x="564" y="514" width="608" height="138" rx="10" fill="#FFFFFF" stroke="#E4E4E7" />
+  <text x="582" y="540" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#09090B">Export Repaired Track &amp; Codepoint Audit</text>
+
+  <rect x="582" y="554" width="124" height="32" rx="6" fill="#18181B" />
+  <text x="644" y="574" text-anchor="middle" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#FFFFFF">Download .srt</text>
+
+  <rect x="716" y="554" width="124" height="32" rx="6" fill="#FFFFFF" stroke="#D4D4D8" />
+  <text x="778" y="574" text-anchor="middle" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#09090B">Download .vtt</text>
+
+  <rect x="850" y="554" width="124" height="32" rx="6" fill="#FFFFFF" stroke="#D4D4D8" />
+  <text x="912" y="574" text-anchor="middle" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="500" fill="#09090B">Download .ass</text>
+
+  <rect x="984" y="554" width="170" height="32" rx="6" fill="#F0FDF4" stroke="#BBF7D0" />
+  <text x="1069" y="574" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" font-weight="600" fill="#15803D">1 ZWNJ PRESERVED</text>
+
+  <rect x="582" y="600" width="572" height="34" rx="6" fill="#FAFAFA" stroke="#E4E4E7" />
+  <text x="596" y="621" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11.5" fill="#52525B">AUDIT: U+0643-&gt;U+06A9 (x7) · U+064A-&gt;U+06CC (x18) · U+0647-&gt;U+06C1 (x3) · ZWSP removed (x1)</text>
+</svg>

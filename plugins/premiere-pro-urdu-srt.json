@@ -1,0 +1,37 @@
+{
+  "id": "premiere-pro-urdu-srt",
+  "name": "Premiere Pro Urdu SRT",
+  "nameUr": "پریمیئر پرو اردو ایس آر ٹی",
+  "version": "1.0.0",
+  "targetTool": "subtitles",
+  "targetApp": "Adobe Premiere Pro / DaVinci Resolve",
+  "description": "Wraps RTL cues with RLE + RLM legacy anchors, isolates embedded English and timestamps, fixes Arabic Kaf/Yeh lookalikes, and balances lines to 40 chars for desktop NLE caption tracks.",
+  "descriptionUr": "پریمیئر پرو اور ڈاونچی ریزولو کے لیے RLE + RLM کنٹرولز، انگریزی الفاظ کی حفاظت، اور عربی نما اردو حروف کی درستگی۔",
+  "exportFormat": "srt",
+  "unicode": {
+    "fixArabicKaf": true,
+    "fixArabicYeh": true,
+    "fixAlefMaksura": true,
+    "fixPresentationForms": true,
+    "hehMode": "urdu-heh-goal",
+    "tehMarbutaMode": "preserve",
+    "preserveDoChashmiHe": true,
+    "stripZeroWidthJunk": true,
+    "preserveZwnj": true,
+    "normalizeUrduPunctuation": false,
+    "digits": "keep"
+  },
+  "bidi": {
+    "mode": "rlm-legacy",
+    "legacyStyle": "rle-rlm",
+    "isolateEmbeddedLtr": true,
+    "anchorTrailingPunctuation": true
+  },
+  "subtitleDefaults": {
+    "maxCharsPerLine": 40,
+    "maxLines": 2,
+    "maxCps": 20,
+    "wrapLines": true,
+    "assFontName": "Jameel Noori Nastaleeq"
+  }
+}

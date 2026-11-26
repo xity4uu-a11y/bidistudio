@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="BidiStudio — Urdu, Arabic and Persian RTL Subtitle, Bidi and Typography Repair Studio">
+  <rect width="1200" height="320" rx="14" fill="#FAFAFA" />
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="13.5" fill="none" stroke="#E4E4E7" />
+
+  <!-- Subtle architectural grid lines -->
+  <line x1="0" y1="80" x2="1200" y2="80" stroke="#F4F4F5" stroke-width="1" />
+  <line x1="0" y1="240" x2="1200" y2="240" stroke="#F4F4F5" stroke-width="1" />
+  <line x1="760" y1="0" x2="760" y2="320" stroke="#E4E4E7" stroke-width="1" />
+
+  <!-- Left brand block -->
+  <rect x="56" y="54" width="48" height="48" rx="10" fill="#FFFFFF" stroke="#D4D4D8" />
+  <text x="80" y="83" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="13" font-weight="700" fill="#09090B">LR/RL</text>
+
+  <rect x="118" y="65" width="196" height="26" rx="13" fill="#F0FDF4" stroke="#BBF7D0" />
+  <circle cx="133" cy="78" r="4" fill="#15803D" />
+  <text x="145" y="82" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#15803D">100% LOCAL · 0 BYTES UPLOADED</text>
+
+  <text x="56" y="156" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="44" font-weight="700" letter-spacing="-1.2" fill="#09090B">BidiStudio</text>
+  <text x="56" y="192" font-family="'Inter', -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="400" fill="#52525B">Urdu, Arabic &amp; Persian RTL Subtitle, Bidi &amp; Typography Repair Studio</text>
+
+  <!-- Feature tags -->
+  <g font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="12" fill="#27272A">
+    <rect x="56" y="224" width="132" height="32" rx="6" fill="#FFFFFF" stroke="#E4E4E7" />
+    <text x="122" y="244" text-anchor="middle">.SRT / .VTT / .ASS</text>
+
+    <rect x="198" y="224" width="150" height="32" rx="6" fill="#FFFFFF" stroke="#E4E4E7" />
+    <text x="273" y="244" text-anchor="middle">UAX #9 + RLE/RLM</text>
+
+    <rect x="358" y="224" width="154" height="32" rx="6" fill="#FFFFFF" stroke="#E4E4E7" />
+    <text x="435" y="244" text-anchor="middle">U+0643 -&gt; U+06A9</text>
+
+    <rect x="522" y="224" width="144" height="32" rx="6" fill="#FFFFFF" stroke="#E4E4E7" />
+    <text x="594" y="244" text-anchor="middle">PDF RTL RECOVERY</text>
+  </g>
+
+  <!-- Right architectural pipeline card -->
+  <rect x="796" y="42" width="356" height="236" rx="10" fill="#FFFFFF" stroke="#E4E4E7" />
+  <text x="816" y="70" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11" font-weight="600" fill="#71717A">PIPELINE AUDIT · DETERMINISTIC</text>
+  <line x1="796" y1="84" x2="1152" y2="84" stroke="#E4E4E7" />
+
+  <!-- Row 1 -->
+  <rect x="816" y="100" width="316" height="44" rx="6" fill="#FAFAFA" stroke="#E4E4E7" />
+  <text x="828" y="119" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11" fill="#71717A">01  UNICODE NORMALIZER</text>
+  <text x="828" y="135" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" fill="#09090B">Kaf/Yeh/Heh + Preserve ZWNJ (U+200C)</text>
+
+  <!-- Row 2 -->
+  <rect x="816" y="154" width="316" height="44" rx="6" fill="#FAFAFA" stroke="#E4E4E7" />
+  <text x="828" y="173" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11" fill="#71717A">02  BIDI ISOLATE &amp; NLE ENGINE</text>
+  <text x="828" y="189" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" fill="#09090B">RLI/LRI/PDI · Premiere/VLC RLM Anchors</text>
+
+  <!-- Row 3 -->
+  <rect x="816" y="208" width="316" height="44" rx="6" fill="#F0FDF4" stroke="#BBF7D0" />
+  <text x="828" y="227" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11" fill="#15803D">03  EXPORT READY</text>
+  <text x="828" y="243" font-family="'JetBrains Mono', ui-monospace, Menlo, monospace" font-size="11.5" fill="#15803D">Balanced RTL Cues · ASS Encoding 178</text>
+</svg>

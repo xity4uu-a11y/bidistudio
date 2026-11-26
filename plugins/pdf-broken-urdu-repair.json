@@ -1,0 +1,33 @@
+{
+  "id": "pdf-broken-urdu-repair",
+  "name": "Broken Urdu PDF Repair",
+  "nameUr": "خراب اردو پی ڈی ایف اصلاح",
+  "version": "1.0.0",
+  "targetTool": "pdf-repair",
+  "targetApp": "Adobe Acrobat / Chrome / Legacy InPage PDFs",
+  "description": "Auto-detects visually reversed RTL text copied from legacy PDFs, decomposes Arabic Presentation Forms (U+FB50-FEFC), keeps URLs/numbers/English forward, and normalizes Urdu codepoints.",
+  "descriptionUr": "پرانے پی ڈی ایف سے کاپی شدہ الٹے اردو متن اور پریزنٹیشن فارمز کو منطقی یونی کوڈ میں بحال کرتا ہے۔",
+  "unicode": {
+    "fixArabicKaf": true,
+    "fixArabicYeh": true,
+    "fixAlefMaksura": true,
+    "fixPresentationForms": true,
+    "hehMode": "urdu-heh-goal",
+    "tehMarbutaMode": "preserve",
+    "preserveDoChashmiHe": true,
+    "stripZeroWidthJunk": true,
+    "preserveZwnj": true,
+    "normalizeUrduPunctuation": false,
+    "digits": "keep"
+  },
+  "bidi": {
+    "mode": "isolates",
+    "isolateEmbeddedLtr": true,
+    "anchorTrailingPunctuation": true
+  },
+  "pdfDefaults": {
+    "mode": "auto",
+    "keepLtrRunsForward": true,
+    "normalizeUnicode": true
+  }
+}

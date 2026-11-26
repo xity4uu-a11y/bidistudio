@@ -1,0 +1,36 @@
+{
+  "id": "youtube-nastaliq-vtt",
+  "name": "YouTube Nastaliq WebVTT",
+  "nameUr": "یوٹیوب نستعلیق ویب وی ٹی ٹی",
+  "version": "1.0.0",
+  "targetTool": "subtitles",
+  "targetApp": "YouTube / HTML5 WebVTT Players",
+  "description": "Applies modern UAX #9 Unicode Bidi Isolates (RLI/LRI/PDI), preserves Nastaliq ZWNJ compounds, normalizes Urdu Kaf/Yeh/Heh, and targets 42-char widescreen WebVTT cues.",
+  "descriptionUr": "یوٹیوب اور جدید ویب پلیئرز کے لیے UAX #9 یونی کوڈ آئسولیٹس اور نستعلیق ZWNJ کی حفاظت۔",
+  "exportFormat": "vtt",
+  "unicode": {
+    "fixArabicKaf": true,
+    "fixArabicYeh": true,
+    "fixAlefMaksura": true,
+    "fixPresentationForms": true,
+    "hehMode": "urdu-heh-goal",
+    "tehMarbutaMode": "preserve",
+    "preserveDoChashmiHe": true,
+    "stripZeroWidthJunk": true,
+    "preserveZwnj": true,
+    "normalizeUrduPunctuation": true,
+    "digits": "keep"
+  },
+  "bidi": {
+    "mode": "isolates",
+    "isolateEmbeddedLtr": true,
+    "anchorTrailingPunctuation": true
+  },
+  "subtitleDefaults": {
+    "maxCharsPerLine": 42,
+    "maxLines": 2,
+    "maxCps": 21,
+    "wrapLines": true,
+    "assFontName": "Jameel Noori Nastaleeq"
+  }
+}
